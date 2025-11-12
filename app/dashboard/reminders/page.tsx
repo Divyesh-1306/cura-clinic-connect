@@ -1,0 +1,16 @@
+'use client';
+
+export default function RemindersPage() {
+  return (
+    <div className="p-6 space-y-6">
+      <div>
+        <h1 className="text-3xl font-bold text-gray-900">Reminders</h1>
+        <p className="text-gray-600 mt-1">Reminder scheduling will be available soon.</p>
+      </div>
+      <div className="bg-white rounded-xl border border-dashed border-gray-300 p-8 text-center">
+        <p className="text-lg font-semibold text-gray-900">Reminders coming soon</p>
+        <p className="text-sm text-gray-600 mt-1">Pending and sent appointment reminders will appear here once enabled.</p>
+      </div>
+    </div>
+  );
+}
